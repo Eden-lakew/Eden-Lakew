@@ -33,7 +33,6 @@ I build data-heavy web apps and mobile tools, and I like taking messy real-world
 - **Foundation Leader** for TWU's first-year Foundations class: I support the course and present sessions to first-year students.
 - **Volunteer coding instructor** at New Hope Community, where I taught kids their first programming concepts.
 
-<!-- TODO: add contact links, e.g.
 ### 📫 Reach me
-[LinkedIn](https://www.linkedin.com/in/YOUR-HANDLE) · [Email](mailto:YOUR-EMAIL)
--->
+
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-edenlakew-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/edenlakew)
