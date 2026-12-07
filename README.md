@@ -21,8 +21,11 @@ I build data-heavy web apps and mobile tools, and I like taking messy real-world
 ### 🛠️ Tech I use
 
 **Languages:** Java · JavaScript · Python · SQL · HTML/CSS
+
 **Web & data:** Leaflet · Vite · pandas · GeoPandas · H3
+
 **Mobile & backend:** Android (Room, LiveData/ViewModel, CameraX) · Firebase (Auth, Firestore)
+
 **Tools:** Git/GitHub · GitLab · Android Studio · VS Code · Agile/Scrum
 
 ### 🌱 Beyond code
